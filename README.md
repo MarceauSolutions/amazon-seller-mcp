@@ -14,6 +14,10 @@ mcp-name: io.github.wmarceau/amazon-seller
 | OAuth Authentication | `amazon_oauth_server.py` | OAuth flow handling |
 | MCP Server | `amazon_seller_mcp.py` | MCP protocol wrapper |
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/marceausolutions-amazon-seller-mcp).
+
 ## Directory Structure
 
 ```
